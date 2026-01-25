@@ -11,6 +11,7 @@ const App = () => {
     const savedHabits = localStorage.getItem('habits')
 
     return savedHabits ? JSON.parse(savedHabits) : []
+    console.log(savedHabits)
   })
   
 
@@ -89,7 +90,7 @@ const App = () => {
   }
 
   return (
-    <div className='app-container'>App
+    <div className='app-container'>
       <Routes>
         <Route path='/add' element={<AddHabit onAdd={addHabit}/>}/>
         <Route path='/' element={<HabitList habits={habits} onEdit={editHabit} onDelete={deleteHabit} onToggle={toggleHabit}/>}/>
