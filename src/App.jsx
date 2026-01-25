@@ -2,7 +2,7 @@ import React from 'react'
 import { useState, useEffect } from 'react'
 
 import AddHabit from './pages/AddHabit/AddHabit'
-import HabitList from './pages/habitList/habitList'
+import HabitList from './pages/HabitList/HabitList'
 import { Route, Routes } from 'react-router'
 
 const App = () => {
